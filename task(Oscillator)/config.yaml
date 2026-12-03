@@ -1,0 +1,10 @@
+oscillator:
+  m: 5
+  k: 3
+  delta: 0.03
+  x0: 1
+  v0: 5
+
+simulation:
+  t_end: 40
+  dt: 0.001

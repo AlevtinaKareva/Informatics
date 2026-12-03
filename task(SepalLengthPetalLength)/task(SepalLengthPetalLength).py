@@ -1,14 +1,14 @@
 import numpy as np
 import matplotlib.pyplot as plt
 import pandas as pd
-data = pd.read_csv('../iris_data.csv')
+data = pd.read_csv('../seminar/iris_data.csv')
 fig, axs = plt.subplots(2, 3, figsize=(18, 10))
 axs = axs.flatten()                                # плоский список из 6 осей
 fig.suptitle('Комбинации длин и ширин лепестков и чашелистников (Petal и Sepal)', fontsize=22)
 
 # 1. SepalLength от SepalWidth
 ax = axs[0]
-ax.set_title('SepalLength от SepalWidth', fontsize=14)
+ax.set_title('SepalLength от S epalWidth', fontsize=14)
 ax.set_xlabel('SepalWidth')
 ax.set_ylabel('SepalLength')
 x_s = np.array(data.loc[data['Species'] == 'Iris-setosa', 'SepalWidthCm'])
