@@ -26,7 +26,6 @@ class Oscillator: #маятник
         k_e = 0.5 * self.m * (self.v ** 2)
         return p_e + k_e
 
-
 class Simulator: #симуляция
     def __init__(self, m, k, delta, x0, v0):
         self.body = Oscillator(m, k, delta, x0, v0)
