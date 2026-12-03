@@ -1,7 +1,7 @@
 import numpy as np
 import matplotlib.pyplot as plt
 import pandas as pd
-data = pd.read_csv('../seminar/iris_data.csv')
+data = pd.read_csv('../seminar_/iris_data.csv')
 fig, axs = plt.subplots(2, 3, figsize=(18, 10))
 axs = axs.flatten()                                # плоский список из 6 осей
 fig.suptitle('Комбинации длин и ширин лепестков и чашелистников (Petal и Sepal)', fontsize=22)
